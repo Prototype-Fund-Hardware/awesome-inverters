@@ -555,6 +555,7 @@ Every rating is backed by a rationale per criterion and public sources. These se
 - [ESPHome](https://esphome.io) - Build local RS485/Modbus bridges for inverters with native components (e.g. Growatt, PIPSolar).
 - [evcc](https://evcc.io) - Local energy management for EV charging and home batteries, supporting many inverters without a cloud.
 - [Home Assistant Energy](https://www.home-assistant.io/docs/energy/) - Local energy dashboard to analyse production and consumption.
+- [Solar Monitor](https://github.com/thoughtpunch/solar-monitor) - Open-source multi-vendor solar & battery monitoring platform, local Modbus TCP / MQTT / Home Assistant / LAN gateway adapters, and AI-native MCP server.
 
 ## Hardening your installation
 
